@@ -4,7 +4,7 @@
 // @author       sivi
 // @match        https://gf2-bbs.exiliumgf.com/*
 // @icon         https://gf2-cn.cdn.sunborngame.com/website/official/web_head.jpg
-// @updateURL    https://cdn.jsdelivr.net/gh/Egnory/gf.sivi@main/sivi.gf.js
+// @updateURL    https://raw.githubusercontent.com/Egnory/gf.sivi/refs/heads/main/sivi.gf.js
 // @run-at       document-start
 // @grant        unsafeWindow
 // ==/UserScript==
