@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         sivi.gf
-// @version      1.1
+// @version      1.2
 // @author       sivi
-// @match        https://gf2-bbs.exiliumgf.com/*
+// @match        https://gf2-bbs.exiliumgf.com/
 // @icon         https://gf2-cn.cdn.sunborngame.com/website/official/web_head.jpg
 // @updateURL    https://raw.githubusercontent.com/Egnory/gf.sivi/refs/heads/main/sivi.gf.js
 // @run-at       document-start
